@@ -112,12 +112,6 @@ npm test
 npm run deploy    # 빌드한 뒤 dist 폴더를 올립니다
 ```
 
-지금은 주소를 아는 사람만 볼 수 있도록 검색에 걸리지 않게 해 두었습니다. 검색에 나오게 하려면 아래 세 곳을 지우고 다시 올리세요.
-
-- `index.html` 의 `<meta name="robots" ...>` 한 줄
-- `public/_headers`
-- `public/robots.txt`
-
 ## 사용한 것
 
 three.js(MIT), Rapier(Apache-2.0), Blender Cycles, OpenImageDenoise, Gowun Batang과 Noto Sans KR(SIL OFL 1.1). 사용 허락 전문은 [licenses.txt](public/licenses.txt)에 있습니다.
