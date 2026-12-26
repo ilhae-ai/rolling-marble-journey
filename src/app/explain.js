@@ -191,4 +191,4 @@ export const ABOUT = `
   <h3>소리</h3><p>녹음은 쓰지 않았습니다. 부딪친 세기와, 물체의 모양과 재질로 정해지는 고유 진동으로부터 하나씩 파형을 만듭니다.</p>
   <h3>비교해 보는 숫자</h3><p>해설의 ‘식’은 교과서의 식으로 구한 값, ‘장치’는 이 장치의 계산 결과를 잰 값입니다. 실물을 잰 것이 아닙니다.</p>
   <h3>사용한 것</h3><p>three.js(MIT), Rapier(Apache-2.0), Blender Cycles(빛의 사전 계산), 글꼴은 Gowun Batang과 Noto Sans KR(둘 다 SIL OFL 1.1). <a href="licenses.txt" target="_blank" rel="noopener">사용 허락 전문</a></p>
-  <p><a href="https://github.com/GitHub30/opus56-pythagoras" target="_blank" rel="noopener">원본 소스 코드 보기</a></p>`;
+  <p><a href="https://github.com/ilhae-ai/rolling-marble-journey" target="_blank" rel="noopener">원본 소스 코드 보기</a></p>`;
