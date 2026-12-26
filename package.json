@@ -1,0 +1,28 @@
+{
+  "name": "rolling-marble-journey",
+  "version": "0.1.0",
+  "private": true,
+  "description": "데굴데굴 구슬 여행 — 물리만으로 움직이는 책상 위의 연쇄 장치",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.js\"",
+    "world": "node tools/build-world.mjs",
+    "deploy": "vite build && cf deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "^1.4.0",
+    "three-mesh-bvh": "^0.10.1",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "^0.21.0",
+    "@dimforge/rapier3d-simd-compat": "^0.21.0",
+    "three": "^0.188.0"
+  }
+}

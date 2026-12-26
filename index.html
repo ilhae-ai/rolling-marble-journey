@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17110c">
+<title>데굴데굴 구슬 여행 — 물리만으로 움직이는 책상 위의 연쇄 장치</title>
+<meta name="description" content="쇠구슬이 구르고, 도미노가 쓰러지고, 실로폰이 울리고, 불이 켜집니다. 물리 계산만으로 끝까지 움직이는 책상 위의 연쇄 장치입니다.">
+<meta property="og:title" content="데굴데굴 구슬 여행">
+<meta property="og:description" content="물리 계산만으로 끝까지 움직이는 책상 위의 연쇄 장치.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marble.ilhae.ai/">
+<meta property="og:image" content="https://marble.ilhae.ai/assets/og.jpg">
+<meta name="robots" content="noindex, nofollow">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/app/style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" role="img" aria-label="책상 위의 연쇄 장치. 쇠구슬이 구르고, 도미노가 쓰러지고, 마지막에 전구가 켜진다"></canvas>
+<main id="cover">
+  <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/cover-tall.webp"><img src="assets/cover-wide.webp" alt=""></picture>
+  <div class="shade"></div>
+  <h1 aria-label="데굴데굴 구슬 여행"><span>데굴데굴</span><span>구슬 여행</span></h1>
+  <div class="foot">
+    <p class="lead">물리만으로 움직이는, <br>책상 위의 연쇄 장치</p>
+    <div id="load"><div class="rail"><i></i></div><p role="status">준비하고 있습니다</p></div>
+    <div id="ready" hidden><button class="go" id="go">시작하기</button><button class="go line" id="play">만지며 놀기</button><button class="quiet" id="mute">소리 없이 시작하기</button></div>
+    <div id="fail" hidden><p></p><button class="go" onclick="location.reload()">다시 불러오기</button></div>
+  </div>
+</main>
+<div id="hud" hidden></div>
+<noscript>이 작품을 보려면 JavaScript를 켜 주세요.</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
